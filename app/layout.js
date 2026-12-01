@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "O que vamos assistir?",
-  description: "Escolha aleatória de um filme ou série para assistir.",
+  title: "Em Construção | TabNews",
+  description: "Projeto de reconstrução do TabNews com agentes de IA.",
 };
 
 export default function RootLayout({ children }) {
